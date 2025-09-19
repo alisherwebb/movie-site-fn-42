@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #e50914;
+  --color-main: #123axg;
+
+  --default-font-family: "Montserrat", "Arial", sans-serif;
+}
+
+@layer base {
+  html {
+    @apply min-h-screen;
+  }
+  body {
+    @apply min-h-screen text-base font-normal;
+  }
+  #root {
+    @apply min-h-screen flex flex-col;
+  }
+  button {
+    @apply cursor-pointer
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto max-w-[1300px] px-5;
+  }
+}
+
+@layer components {
+  .input {
+    @apply block w-full py-2 rounded-sm focus:outline-primary px-2 text-gray-800 outline-2 outline-gray-800
+  }
+}
